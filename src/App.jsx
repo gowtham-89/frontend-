@@ -1,4 +1,4 @@
-import TodoList from "./TodoList";
+import Todolist from "./Todolist";
 import "./App.css";
 
 function App() {

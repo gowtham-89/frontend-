@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-function TodoList() {
+function Todolist() {
   const [task, setTask] = useState("");
   const [desc, setDesc] = useState("");
   const [category, setCategory] = useState("Study");
@@ -93,4 +93,4 @@ function TodoList() {
   );
 }
 
-export default TodoList;
+export default Todolist;
